@@ -1,1 +1,1 @@
-"# Git Practice" 
+"Learning git from SVN.""Author: Dhaval Prajapati" 
